@@ -22,7 +22,7 @@ AksaTechs builds and runs its own software products and provides software develo
 | Project | Status | What it is |
 |---|---|---|
 | [AKSAPOS](https://www.aksapos.com) | Commercial | Point of sale and fiscalisation for Kosovo |
-| [AksaClinic](https://www.aksaclinic.com) | Commercial | Clinic management and patient records |
+| [AksaClinic](https://www.aksaclinic.com) | Commercial | Clinic management and patient records; [project page](https://github.com/aksatechs26/aksaclinic) |
 | [LegalAiAuditor](https://www.legalaiauditor.com) | Commercial | Automated screening of privacy policies and terms; not legal advice |
 | [ERSIVA](https://ersiva.com) | Beta, before launch | Pharmacy marketplace for Kosovo |
 | [VeturaIme](https://www.veturaime.com) | Prototype | Car marketplace for Kosovo |
