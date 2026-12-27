@@ -26,7 +26,7 @@ AksaTechs builds and runs its own software products and provides software develo
 | [LegalAiAuditor](https://www.legalaiauditor.com) | Commercial | Automated screening of privacy policies and terms; not legal advice |
 | [ERSIVA](https://ersiva.com) | Beta, before launch | Pharmacy marketplace for Kosovo |
 | [VeturaIme](https://www.veturaime.com) | Prototype | Car marketplace for Kosovo |
-| [AksaMind](https://aksatechs.com/ai-research/aksamind) | Research | Experimental AI research using third-party models |
+| [AksaMind](https://aksatechs.com/ai-research/aksamind) | Research | Experimental AI research using third-party models; [project page](https://github.com/aksatechs26/aksamind) |
 
 The full list, with the status of each project, is on the [portfolio page](https://aksatechs.com/portfolio) and as data in [portfolio.json](https://aksatechs.com/portfolio.json).
 
